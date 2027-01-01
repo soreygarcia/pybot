@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      id="meta-description"
+      name="description"
+      content="Meet PyBot and try the expressions used throughout the course."
+      data-i18n-content="meta.meetDescription"
+    />
+    <meta name="theme-color" content="#fff8ec" />
+    <title>Meet PyBot — PyBot</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="meet-page" data-page="meet">
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+    <header class="site-header lesson-site-header">
+      <a class="brand" href="index.html" aria-label="PyBot, home" data-i18n-aria-label="a11y.home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>PyBot</span>
+      </a>
+      <div class="lesson-header-tools">
+        <a class="meet-home-link" href="index.html" data-i18n="course.home">Home</a>
+        <div
+          class="language-switch"
+          role="group"
+          aria-label="Choose language"
+          data-i18n-aria-label="a11y.language"
+        >
+          <button class="language-button is-active" type="button" data-language="en" aria-pressed="true">EN</button>
+          <button class="language-button" type="button" data-language="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="meet-main" id="main-content">
+      <header class="meet-intro">
+        <p class="eyebrow eyebrow-blue" data-i18n="meet.eyebrow">YOUR ROBOT GUIDE</p>
+        <h1 data-i18n="meet.title">Meet PyBot.</h1>
+        <p data-i18n="meet.intro">Choose a face. PyBot uses each one to help you learn.</p>
+      </header>
+
+      <section class="hero-stage meet-stage" aria-label="Try PyBot expressions" data-i18n-aria-label="a11y.moods">
+        <div class="spark spark-one" aria-hidden="true">+</div>
+        <div class="spark spark-two" aria-hidden="true">✦</div>
+        <div class="spark spark-three" aria-hidden="true">•</div>
+
+        <div class="speech-bubble" id="pybot-message" aria-live="polite">
+          <span class="speech-kicker" data-i18n="pybot.says">PYBOT SAYS</span>
+          <p>Hello! I am PyBot. Want to try one idea?</p>
+        </div>
+
+        <div class="pybot-wrap" data-mood="happy">
+          <div class="pybot" role="img" aria-label="PyBot is happy and waves hello">
+            <div class="antenna" aria-hidden="true"><span></span></div>
+            <div class="ear ear-left" aria-hidden="true"></div>
+            <div class="ear ear-right" aria-hidden="true"></div>
+            <div class="bot-head">
+              <div class="bot-screen">
+                <div class="brow brow-left" aria-hidden="true"></div>
+                <div class="brow brow-right" aria-hidden="true"></div>
+                <div class="eye eye-left" aria-hidden="true"><span></span></div>
+                <div class="eye eye-right" aria-hidden="true"><span></span></div>
+                <div class="cheek cheek-left" aria-hidden="true"></div>
+                <div class="cheek cheek-right" aria-hidden="true"></div>
+                <div class="mouth" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="bot-neck" aria-hidden="true"></div>
+            <div class="arm arm-left" aria-hidden="true"><span class="hand"></span></div>
+            <div class="arm arm-right" aria-hidden="true"><span class="hand"></span></div>
+            <div class="bot-body">
+              <div class="chest-light" aria-hidden="true"></div>
+              <span class="chest-code" aria-hidden="true">&lt;/&gt;</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mood-panel meet-mood-panel">
+          <p data-i18n="mood.prompt">Try a face</p>
+          <div class="mood-controls" role="group" aria-label="PyBot expressions" data-i18n-aria-label="a11y.moods">
+            <button class="mood-button is-active" type="button" data-mood="happy" aria-pressed="true">
+              <span aria-hidden="true">●</span><b data-i18n="mood.happy">Happy</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="encouraging" aria-pressed="false">
+              <span aria-hidden="true">↗</span><b data-i18n="mood.encouraging">You can do it</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="thinking" aria-pressed="false">
+              <span aria-hidden="true">?</span><b data-i18n="mood.thinking">Thinking</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="celebrating" aria-pressed="false">
+              <span aria-hidden="true">★</span><b data-i18n="mood.celebrating">Celebrating</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="surprised" aria-pressed="false">
+              <span aria-hidden="true">!</span><b data-i18n="mood.surprised">Surprised</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="curious" aria-pressed="false">
+              <span aria-hidden="true">◌</span><b data-i18n="mood.curious">Curious</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="focused" aria-pressed="false">
+              <span aria-hidden="true">—</span><b data-i18n="mood.focused">Focused</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="welcoming" aria-pressed="false">
+              <span aria-hidden="true">◡</span><b data-i18n="mood.welcoming">Welcome</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="starry" aria-pressed="false">
+              <span aria-hidden="true">✦</span><b data-i18n="mood.starry">Amazed</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="wink" aria-pressed="false">
+              <span aria-hidden="true">;</span><b data-i18n="mood.wink">Wink</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="proud" aria-pressed="false">
+              <span aria-hidden="true">♥</span><b data-i18n="mood.proud">Proud</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="deciding" aria-pressed="false">
+              <span aria-hidden="true">⇄</span><b data-i18n="mood.deciding">Deciding</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="counting" aria-pressed="false">
+              <span aria-hidden="true">#</span><b data-i18n="mood.counting">Counting</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="determined" aria-pressed="false">
+              <span aria-hidden="true">↑</span><b data-i18n="mood.determined">Ready</b>
+            </button>
+            <button class="mood-button" type="button" data-mood="dizzy" aria-pressed="false">
+              <span aria-hidden="true">@</span><b data-i18n="mood.dizzy">Dizzy</b>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-us" aria-labelledby="about-us-title">
+        <div class="about-us-orbit" aria-hidden="true">
+          <span class="about-planet"></span>
+          <span class="about-star star-a">✦</span>
+          <span class="about-star star-b">+</span>
+          <span class="about-rocket">↗</span>
+        </div>
+
+        <div class="about-us-copy">
+          <p class="eyebrow" data-i18n="about.eyebrow">THE PEOPLE BEHIND PYBOT</p>
+          <h2 id="about-us-title" data-i18n="about.title">PyBot began with us.</h2>
+          <p data-i18n="about.sorey">
+            Hi, I am Sorey García. I work in technology and built PyBot with María Ángel in mind.
+          </p>
+          <p data-i18n="about.maria">
+            She loves science, space, and programming. I wanted a playful path that could guide her one small step at a time, without rushing or overwhelming her.
+          </p>
+          <strong data-i18n="about.signature">Made by Sorey. Inspired by María Ángel.</strong>
+
+          <a class="about-profile" href="https://co.linkedin.com/in/soreygarcia" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="about.profile">Meet Sorey on LinkedIn</span> ↗
+          </a>
+        </div>
+      </section>
+
+      <section class="colombia-love" aria-labelledby="colombia-love-title">
+        <aside class="lesson-pybot-scene topic-pybot-scene scene-colombia">
+          <div class="lesson-pybot-bubble">
+            <span class="speech-kicker" data-i18n="pybot.says">PYBOT SAYS</span>
+            <p data-i18n="colombia.pybot">Made with love from Colombia!</p>
+          </div>
+
+          <span class="colombia-heart heart-a" aria-hidden="true">♥</span>
+          <span class="colombia-heart heart-b" aria-hidden="true">♥</span>
+          <span class="colombia-heart heart-c" aria-hidden="true">♥</span>
+
+          <div class="colombia-flag" aria-hidden="true"><i></i><b></b></div>
+
+          <div class="pybot-wrap lesson-pybot-figure" data-mood="proud">
+            <div class="pybot" role="img" aria-label="PyBot smiles and waves a small flag of Colombia" data-i18n-aria-label="colombia.robotLabel">
+              <div class="antenna" aria-hidden="true"><span></span></div>
+              <div class="ear ear-left" aria-hidden="true"></div>
+              <div class="ear ear-right" aria-hidden="true"></div>
+              <div class="bot-head">
+                <div class="bot-screen">
+                  <div class="brow brow-left" aria-hidden="true"></div>
+                  <div class="brow brow-right" aria-hidden="true"></div>
+                  <div class="eye eye-left" aria-hidden="true"><span></span></div>
+                  <div class="eye eye-right" aria-hidden="true"><span></span></div>
+                  <div class="cheek cheek-left" aria-hidden="true"></div>
+                  <div class="cheek cheek-right" aria-hidden="true"></div>
+                  <div class="mouth" aria-hidden="true"></div>
+                </div>
+              </div>
+              <div class="bot-neck" aria-hidden="true"></div>
+              <div class="arm arm-left" aria-hidden="true"><span class="hand"></span></div>
+              <div class="arm arm-right" aria-hidden="true"><span class="hand"></span></div>
+              <div class="bot-body">
+                <div class="chest-light" aria-hidden="true"></div>
+                <span class="chest-code" aria-hidden="true">&lt;/&gt;</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="colombia-love-copy">
+          <p class="eyebrow" data-i18n="colombia.eyebrow">WHERE PYBOT COMES FROM</p>
+          <h2 id="colombia-love-title" data-i18n="colombia.title">Made with love from Colombia.</h2>
+          <p data-i18n="colombia.text">
+            PyBot was born in Colombia, a land of mountains, music, coffee, and very curious kids. Wherever you are, you are welcome here.
+          </p>
+        </div>
+      </section>
+
+      <section class="picks-teaser runtime-thanks" aria-labelledby="runtime-thanks-title">
+        <p class="eyebrow" data-i18n="thanks.eyebrow">MADE POSSIBLE BY</p>
+        <h2 id="runtime-thanks-title" data-i18n="thanks.title">Thank you, Pyodide!</h2>
+        <p data-i18n="thanks.text">Every time you press Run Python, real Python runs right inside your browser. That magic comes from Pyodide, a free, open-source project built by many kind people around the world. Without it, PyBot could not let you code without installing anything.</p>
+        <p class="runtime-thanks-note" data-i18n="thanks.grownups">For grown-ups: Pyodide brings CPython to the browser with WebAssembly. It was created in 2018 by Michael Droettboom at Mozilla and is now an independent, community-driven project under the Mozilla Public License 2.0. PyBot is not affiliated with Pyodide.</p>
+        <div class="runtime-thanks-links">
+          <a class="picks-teaser-link" href="https://pyodide.org/" target="_blank" rel="noopener noreferrer" data-i18n="thanks.link">Visit Pyodide (new tab)</a>
+          <a class="runtime-thanks-people" href="https://github.com/pyodide/pyodide/graphs/contributors" target="_blank" rel="noopener noreferrer" data-i18n="thanks.contributors">Meet the people who make it</a>
+        </div>
+      </section>
+
+      <section class="picks-teaser" aria-labelledby="picks-teaser-title">
+        <p class="eyebrow" data-i18n="picks.meetEyebrow">WHAT ELSE WE USE</p>
+        <h2 id="picks-teaser-title" data-i18n="picks.meetTitle">Our picks.</h2>
+        <p data-i18n="picks.meetText">Robots, building kits and games María Ángel learns with, besides PyBot.</p>
+        <a class="picks-teaser-link" href="picks.html" data-i18n="picks.meetLink">See our picks</a>
+      </section>
+    </main>
+  </body>
+</html>
